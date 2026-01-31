@@ -20,15 +20,10 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/television/protos/Television.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/telephone/protos/OfficeTelephone.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/BunchOfSunFlowers.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/RoundTable.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/Chair.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/CeilingLight.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Ceiling.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Toilet.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Bathtube.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/WashingMachine.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/BathroomSink.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/mirror/protos/Mirror.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/school_furniture/protos/Clock.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Armchair.proto"
@@ -37,11 +32,13 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/FruitBowl.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Apple.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Orange.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Carpet.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/WaterBottle.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/hospital/protos/MedicineBottle.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Cypress.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Leather.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Carpet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/RoundTable.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/PublicToilet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
 
 WorldInfo {
   info [
@@ -50,8 +47,8 @@ WorldInfo {
   physicsDisableLinearThreshold 0.14
 }
 Viewpoint {
-  orientation -0.20907822470607723 0.5780927670293292 0.7887300226707036 0.865956765723603
-  position -5.854928963837386 -0.02159923463065727 2.1448473045874965
+  orientation 0.21188670044341892 0.905813426122031 -0.3668869897288111 1.1290392711314192
+  position -19.696981169392867 9.795199076063987 30.415376238616577
   follow "TURTLEBOT3_BURGER"
   followType "Mounted Shot"
 }
@@ -62,45 +59,70 @@ TexturedBackgroundLight {
 RectangleArena {
   floorSize 30 40
 }
+Cabinet {
+  hidden position_6_0 4.4798591515123944e-05
+  hidden translation_7 -2.165178049161307e-05 -1.1778885644631032e-09 0
+  hidden rotation_7 0 0 1 0.00010880290780680636
+  hidden position_10_0 -3.808554283768473e-05
+  hidden translation_11 -1.5646180354510148e-05 7.236267418608833e-10 0
+  hidden rotation_11 0 0 -0.9999999999999999 9.24988377934487e-05
+  hidden translation_15 0.18970430665999966 0 0
+  hidden translation_23 0.13927089493115152 0 0
+  hidden translation_31 0.18970430666000393 0 0
+  hidden translation_39 0.11244026847489069 0 0
+  translation -1.38 -6.34 0
+  rotation 0 0 1 1.01503e-06
+}
+PublicToilet {
+  translation 3.06003 -8.75 0
+  rotation 0 0 1 1.5708
+}
+Carpet {
+  translation -5.54 -6.71 0
+}
+RoundTable {
+  translation -5.47 -6.6 0
+}
+RoundTable {
+  translation 1.56 0.86 0
+  name "round table(1)"
+}
 WaterBottle {
-  translation -10.07 9.799999999995194 0.7078038000000003
-  rotation -0.9999999999997649 2.9790592412095745e-07 -6.17859591329916e-07 2.139823078667437e-09
+  translation -10.069999739050514 9.799993426389806 0.7079180997450076
+  rotation -0.9987523675418206 -0.04993681070688691 -0.00015253207118662851 0.002485335558654531
 }
 Television {
   translation -11 3.99 1.53
   rotation 0 0 1 -1.5707953071795862
   name "television(1)"
 }
-Carpet {
-  translation -10.82 1.21 0
+Apple {
+  translation -11.953012139078613 -6.263707171282297 0.7987898063326622
+  rotation 0.2540488378787884 0.9532519776369823 -0.16361495990165223 0.6073171094872015
 }
 Apple {
-  translation -11.95329175802576 -6.262655854483963 0.7987885920023245
-  rotation 0.23934488019627764 0.9439416063511159 -0.22735054898351248 0.6093804035526775
-}
-Apple {
-  translation -11.853775430275592 -6.2529718801213985 0.7983327725300183
-  rotation -0.30347052493385407 0.46940287902084976 0.8291963444584816 0.6123124566068314
+  translation -11.853619003159496 -6.252787855123906 0.7984242009981202
+  rotation -0.2874302317899195 0.48289562554306503 0.8271612156554277 0.6024830224877674
   name "apple(1)"
 }
 Apple {
-  translation -11.898170291422348 -6.2247078248635805 0.8830328800205597
-  rotation -0.3456730739763017 0.7160994905879411 0.6063923197959102 0.3123053837524267
+  translation -11.897998453925991 -6.224640491818781 0.8831654263382658
+  rotation -0.37629262286960696 0.6791615920174342 0.630193140158044 0.3067978528341428
   name "apple(4)"
 }
 Apple {
-  translation -11.825102743076693 -6.296711903494608 0.8831420976197283
-  rotation 0.9368840472506763 -0.2798493911834047 -0.20960105023942638 1.2322088312630104
+  translation -11.825145633444233 -6.2967166989927135 0.8832160086619055
+  rotation 0.9363586990202881 -0.2818029601981224 -0.20933102587196442 1.2281643500370591
   name "apple(5)"
 }
 Apple {
-  translation -11.99715423355658 -6.353175622710173 0.8869035941557031
-  rotation 0.9431070708760354 0.023565184958198124 -0.33165303393985507 -2.647094282665665
+  translation -11.99710671290081 -6.3531996778598065 0.8869759135937902
+  rotation 0.9429861256039063 0.027330981709738116 -0.331707980545111 -2.6425541285885594
   name "apple(2)"
 }
 Apple {
-  translation -11.925582238134613 -6.413016510615208 0.9227515675971009
-  rotation 0.4275347054858129 0.3790938012429079 0.8206716550876859 0.8798015723757551
+  translation -11.92519246059275 -6.412817613931358 0.9225135901309133
+  rotation 0.4267914552466485 0.3864253779022873 0.8176334637485936 0.8868372075739812
   name "apple(3)"
 }
 Chair {
@@ -132,57 +154,53 @@ Chair {
   name "chair(2)"
 }
 Plate {
-  translation -11.62308156674153 -5.659175662146779 0.7399748985516454
-  rotation 0.009679263037467349 0.31873611021830167 0.9477940725231185 0.0012561275236471115
+  translation -11.62308171233186 -5.65917566240303 0.7399748253068031
+  rotation 0.006151626993715282 0.3326505813176276 0.9430300887216562 0.0012624746927460337
 }
 Plate {
-  translation -12.212918208170152 -5.659868910308532 0.7399755034888987
-  rotation 0.017598556098783955 0.3100550208285648 0.9505557189782387 0.0013412541356175995
+  translation -12.212918354311837 -5.659868911360466 0.7399748089049524
+  rotation -0.006466778023298953 0.3138473445072162 0.9494514337909897 0.0013428066094869132
   name "plate(3)"
 }
 Plate {
-  translation -12.231129157033868 -6.080605075357835 0.7399680244635946
-  rotation -0.09719423922160203 -0.2376547768168328 0.9664747730377008 0.001359967113994184
+  translation -12.231129120070868 -6.080605116861464 0.7399747528043085
+  rotation -0.21740506550884373 -0.2029642431708276 0.9547463293907908 0.001376707520215782
   name "plate(4)"
 }
 Plate {
-  translation -12.231287513897401 -6.560222467673096 0.7399748578616302
-  rotation 0.20284949345089964 0.19533691648248705 0.9595288281577722 0.001423747336601783
+  translation -12.231287617907658 -6.5602223645623585 0.739974807238082
+  rotation 0.20638023184201423 0.2105314582268496 0.95555413504506 0.001429667873983958
   name "plate(5)"
 }
 Plate {
-  translation -12.25168694489831 -6.980033265289795 0.7399752410577161
-  rotation 0.006158406545013859 -0.3397533049597071 0.9404944262449313 0.0012513198291051963
+  translation -12.251686793604497 -6.980033265731315 0.7399744631531852
+  rotation -0.016093297690694425 -0.32836824080081745 0.9444126768541466 0.0012461375450553618
   name "plate(6)"
 }
 Plate {
-  translation -11.613031152023675 -6.08907574617834 0.7399680243998045
-  rotation -0.09400158938585541 -0.22738445753483452 0.969257452725808 0.0014191760013527535
+  translation -11.613031151342232 -6.089075746657912 0.7399685543738481
+  rotation -0.10064071382530519 -0.22950019738907365 0.9680914761111727 0.0014208866210886361
   name "plate(1)"
 }
 Plate {
-  translation -11.6224242992389 -6.559011364822843 0.7399680244000462
-  rotation -0.09417141371106606 -0.22764044740269584 0.9691808765890708 0.0014174393652865217
+  translation -11.62242429843268 -6.559011365200254 0.739967875559862
+  rotation -0.09454409145370583 -0.22609721880399655 0.9695057825615537 0.0014169645760524511
   name "plate(2)"
 }
 Plate {
-  translation -11.632186459321186 -6.969194713134001 0.7399755470638201
-  rotation 0.014383004280206746 0.31632412878607613 0.9485421312390954 0.0013129532635154165
+  translation -11.632186605675974 -6.969194714027448 0.7399756302234173
+  rotation -0.0014084924424323912 0.3216661825534644 0.9468520914855292 0.0013152889059464272
   name "plate(7)"
 }
 TexturedBackgroundLight {
 }
 Cabinet {
-  hidden position_6_0 5.7598189090820834e-05
-  hidden translation_7 -1.1462039622735692e-05 -3.300964501740111e-10 0
-  hidden rotation_7 0 0 0.9999999999999999 5.7598190657556366e-05
-  hidden position_10_0 -4.896712650559465e-05
-  hidden translation_11 -8.282789445111282e-06 2.0279222745500647e-10 0
-  hidden rotation_11 0 0 -1 4.896712930780625e-05
-  hidden position_14_0 -3.139681095425129e-37
-  hidden position_22_0 -3.1396810957620145e-37
-  hidden position_30_0 -3.1396810954311367e-37
-  hidden position_38_0 -6.533938910080884e-37
+  hidden position_6_0 4.4798591515216935e-05
+  hidden translation_7 -4.967892775655491e-05 -6.200994911997881e-09 0
+  hidden rotation_7 0 0 1 0.00024964285333343723
+  hidden position_10_0 -3.808554283768473e-05
+  hidden translation_11 -3.589937868996626e-05 3.80953396605932e-09 0
+  hidden rotation_11 0 0 -1 0.0002122339407826346
   translation 4.19 3.49 0
   rotation 0 0 1 1.5708
   name "cabinet(1)"
@@ -214,20 +232,6 @@ CeilingLight {
   translation 2.67 8.1 3.08
   name "ceiling light 1 R1(9)"
   bulbColor 1 1 0.8
-}
-BathroomSink {
-  translation -2.09 -2.9 0.7
-  rotation 0 0 1 3.14159
-}
-WashingMachine {
-  translation -4.36 -1.67 0.53
-}
-Bathtube {
-  translation -4.24 -3.54 0
-}
-Toilet {
-  translation -3.02 -4.35 0
-  rotation 0 0 1 1.5708
 }
 Ceiling {
   translation -3 6 3
@@ -356,8 +360,8 @@ BunchOfSunFlowers {
   name "bunch of sunflowers(6)"
 }
 OfficeTelephone {
-  translation -1.4918582602517656 -2.787803115911328 0.7449108316104561
-  rotation -0.002181949670393245 -0.9999827559386123 -0.005452240003288794 0.9238235573431565
+  translation -1.5069973459999966 -2.787858361938393 0.7449108316104567
+  rotation -0.0024411631279356804 -0.9999791821965751 -0.0059729302734770374 0.9238265190361775
 }
 Television {
   translation -1.57 -3.47 1.06
@@ -379,55 +383,47 @@ Monitor {
   rotation 0 0 1 3.14159
 }
 Solid {
-  translation 0 0 -543796045.0538588
+  translation 0 0 -1198991686.768174
   name "solid(3)"
   physics Physics {
     mass 8
   }
-  linearVelocity 0 0 -27441.002880026477
+  linearVelocity 0 0 -116652.98592017071
 }
 Solid {
-  translation 0 0 -543969646.349854
+  translation 0 0 -1199165288.0641694
   name "solid(2)"
   physics Physics {
     mass 3
     damping Damping {
     }
   }
-  linearVelocity 0 0 -27441.002880026477
+  linearVelocity 0 0 -116652.98592017071
 }
 Sofa {
-  translation -12.89 1.2 0
-  name "sofa(1)"
-}
-Sofa {
-  translation -8.84 1.2 0
-  rotation 0 0 1 3.14159
-  name "sofa(6)"
-}
-Sofa {
-  translation -10.85 -0.51 0
+  translation 1.53 -1.03999 0
   rotation 0 0 1 1.5708
-  name "sofa(5)"
-}
-Sofa {
-  translation -1.34 -0.86 0
   name "sofa(3)"
 }
 Sofa {
-  translation 0.25 2.65 0
+  translation 1.49 2.65 0
   rotation 0 0 1 -1.5707953071795862
   name "sofa(2)"
+}
+Sofa {
+  translation -5.79 -8.36 0
+  rotation 0 0 1 1.5708
+  name "sofa(1)"
 }
 Sofa {
   translation -0.97 8.39 0
   name "sofa(4)"
 }
 OfficeChair {
-  hidden position_0_0 -0.0001497556695480438
-  hidden rotation_1 0 0 -0.9999999999999999 0.0001497556706882626
-  translation 3.5920179701901715 6.350409095336161 -0.0014153365293718134
-  rotation -0.0010132225670397323 -0.041983767139079045 -0.9991177791816344 0.03346814161971863
+  hidden position_0_0 -0.0001497203643472389
+  hidden rotation_1 0 0 -0.9999999999999999 0.004737588223877518
+  translation 3.5920185366516426 6.350409069861323 -0.0014153309471406361
+  rotation -0.0011960668935812552 -0.0419805109931615 -0.9991177138459407 0.03346812329285195
   name "office chair(1)"
   seatAppearance Leather {
     colorOverride 0.6 0.6 0.7
@@ -437,35 +433,17 @@ OfficeChair {
   }
 }
 Cabinet {
-  hidden position_6_0 7.55150067327373e-05
-  hidden translation_7 -1.9160045065053688e-05 -7.234355892116184e-10 0
-  hidden rotation_7 0 0 1 7.551500964550424e-05
-  hidden position_10_0 -0.00014787460707054185
-  hidden translation_11 -7.503896908446802e-05 5.548180137537884e-09 0
-  hidden rotation_11 0 0 -1 0.00014787460705703868
-  hidden position_14_0 -3.935547219563734e-40
-  hidden position_22_0 -3.935547218945564e-40
-  hidden position_30_0 -3.935547219555484e-40
-  hidden position_38_0 -8.190192468414036e-40
+  hidden position_6_0 5.8733894125400836e-05
+  hidden translation_7 -8.304372577730566e-05 -1.3590029990240282e-08 0
+  hidden rotation_7 0 0 1 0.000327298171315693
+  hidden position_10_0 -0.00011501358327684202
+  hidden translation_11 -0.000325234877112979 1.0422478968763471e-07 0
+  hidden rotation_11 0 0 -1 0.0006409200924480884
   translation -13.61 9.1 0
   rotation 0 0 -1 5.307156870259904e-06
   name "cabinet(4)"
   depth 0.7
   innerThickness 0.17
-}
-Chair {
-  translation 1.61 -4.28 1
-  rotation 0 0 1 1.5708
-}
-Chair {
-  translation 0.95 -4.28 0
-  rotation 0 0 1 1.5708
-  name "chair(1)"
-}
-Chair {
-  translation 0.25 -4.28 0
-  rotation 0 0 1 1.5708
-  name "chair(2)"
 }
 WallPlug {
   translation 4.81 -2.43 0.56
@@ -485,31 +463,26 @@ Radiator {
   translation -0.509996 -4.68 0.3
   rotation 0 0 1 1.5708
 }
-Radiator {
-  translation -2.21 -3.83 0.3
-  rotation 0 0 1 -3.1415853071795863
-  name "radiator(1)"
-}
 Table {
   translation -1.26 -3.42 0
 }
 Door {
-  hidden translation_5 0.0016388513725284493 0.00019992590270501154 1.3322676295501878e-15
-  hidden rotation_5 0 0 -1 0.0013446670730600078
+  hidden translation_5 0.0037708416324572225 0.0008603085393021348 2.4424906541753444e-15
+  hidden rotation_5 0 0 -1 0.0058280564758756825
   translation -13.77 -1.28 0
   rotation 0 0 1 3.14159
   name "door(3)"
   size 0.2 1 3
-  position -0.17436621381333264
+  position -0.1788496032170675
 }
 Door {
-  hidden translation_5 -0.03709802020471717 -0.013675460401817885 1.9984014443252818e-15
-  hidden rotation_5 0 0 1 0.081332945133126
+  hidden translation_5 -0.03764617376563803 -0.013898152821835319 2.4424906541753444e-15
+  hidden rotation_5 0 0 1 0.0825214486370262
   translation -3.47999 10.21 0
   rotation 0 0 1 -1.5707953071795862
   name "door(4)"
   size 0.2 1 3
-  position -0.0011921940472061155
+  position -3.6905432845604194e-06
   selfClosing TRUE
 }
 Window {
@@ -543,13 +516,23 @@ Pedestrian {
   rotation -0.577349935856137 -0.577349935856137 -0.5773509358560258 2.09439
   name "Patient 1(2)"
 }
+Pedestrian {
+  translation -3.28999 -2.25 1.20998
+  rotation -0.577349935856137 -0.577349935856137 -0.5773509358560258 2.09439
+  name "Patient 1(3)"
+}
+Pedestrian {
+  translation -12.25 -1.28 1.30999
+  rotation -0.577349935856137 -0.577349935856137 -0.5773509358560258 2.09439
+  name "Patient 1(4)"
+}
 Solid {
-  translation 0 0 -544136828.3585525
+  translation 0 0 -1199332470.0728679
   name "solid(1)"
   physics Physics {
     mass 40
   }
-  linearVelocity 0 0 -27441.002880026477
+  linearVelocity 0 0 -116652.98592017071
 }
 SpotLight {
   attenuation 0 0 1
@@ -571,8 +554,30 @@ Bed {
   rotation 0 0 1 -1.5707953071795862
   name "bed(2)"
 }
+Bed {
+  translation -3.09999 -2.49 0
+  rotation 0 0 1 -1.5707953071795862
+  name "bed(3)"
+}
+Bed {
+  translation -12.2 -1.6 0
+  rotation 0 0 1 -1.5707953071795862
+  name "bed(4)"
+}
 Wall {
-  translation -2.05 -4.9 0
+  translation -7.54 0.41 0
+  rotation 0 0 1 1.5707963267948968
+  name "wall(8)"
+  size 0.2 2.5 3
+}
+Wall {
+  translation -11.69 0.46 0
+  rotation 0 0 1 1.5707963267948968
+  name "wall(24)"
+  size 0.2 4 3
+}
+Wall {
+  translation -2.05 -9.87 0
   rotation 0 0 1 1.5707963267948968
   name "wall(1)"
   size 0.2 14 3
@@ -596,6 +601,12 @@ Wall {
   size 0.2 3.2 3
 }
 Wall {
+  translation -3.35 0.35 0
+  rotation 0 0 1 1.5707963267948968
+  name "wall(7)"
+  size 0.2 3 3
+}
+Wall {
   translation -12.77 10.21 0
   rotation 0 0 1 1.5707963267948968
   name "wall(18)"
@@ -606,45 +617,6 @@ Wall {
   rotation 0 0 1 1.5707963267948968
   name "wall(19)"
   size 0.2 6.9 3
-}
-Cypress {
-  translation -6.43 -7.18 -0.04
-}
-Cypress {
-  translation -6.43 -8.58 -0.04
-  name "cypress tree(9)"
-}
-Cypress {
-  translation -4.99 -7.18 -0.04
-  name "cypress tree(1)"
-}
-Cypress {
-  translation -4.99 -8.56 -0.04
-  name "cypress tree(8)"
-}
-Cypress {
-  translation -3.29 -7.18 -0.04
-  name "cypress tree(2)"
-}
-Cypress {
-  translation -3.29 -8.56 -0.04
-  name "cypress tree(7)"
-}
-Cypress {
-  translation -1.5 -7.18 -0.04
-  name "cypress tree(3)"
-}
-Cypress {
-  translation -1.5 -8.53 -0.04
-  name "cypress tree(6)"
-}
-Cypress {
-  translation 0.24 -7.18 -0.04
-  name "cypress tree(4)"
-}
-Cypress {
-  translation 0.24 -8.62 -0.04
-  name "cypress tree(5)"
 }
 DEF flacon MedicineBottle {
   translation -9.92 9.75 0.75
@@ -698,29 +670,14 @@ Armchair {
   name "armchair(1)"
 }
 Armchair {
-  translation -9.76 -8.59001 0
-  rotation 0 0 1 -3.1415853071795863
-  name "armchair(2)"
-}
-Armchair {
-  translation -9.76 -7.35001 0
-  rotation 0 0 1 -3.1415853071795863
-  name "armchair(6)"
-}
-Armchair {
-  translation -9.76 -6.03001 0
-  rotation 0 0 1 -3.1415853071795863
-  name "armchair(7)"
-}
-Armchair {
-  translation -6.75001 -4.12001 0
-  rotation 0 0 1 1.5708
+  translation -7.51001 -6.77001 0
+  rotation 0 0 -1 -5.307179586466759e-06
   name "armchair(4)"
 }
 Armchair {
-  translation -8.26001 -4.12001 0
-  rotation 0 0 1 1.5708
-  name "armchair(5)"
+  translation -3.76001 -6.77001 0
+  rotation 0 0 1 -3.1415853071795863
+  name "armchair(2)"
 }
 Armchair {
   translation -1.1 4.11 -3.9778e-15
@@ -754,13 +711,8 @@ Wall {
   size 0.25 3.96 3
 }
 Wall {
-  translation -1.875 -2 0
-  size 0.25 5 3
-}
-Wall {
-  translation -4.89 -2.49 0
-  name "wall(6)"
-  size 0.2 4.99 3
+  translation -1.875 -4.75 0
+  size 0.25 10 3
 }
 Wall {
   translation -13.77 -5.78 0
@@ -792,28 +744,22 @@ Wall {
   size 0.2 5 3
 }
 Wall {
-  translation -11.37 -9.69 0
+  translation -11.37 -9.85 0
   rotation 0 0 1 1.5708
   name "wall(15)"
   size 0.2 5 3
 }
 Wall {
-  translation -3.98 -0.119993 0
-  rotation 0 0 1 1.5708
-  name "wall(7)"
-  size 0.25 1.8 3
-}
-Wall {
-  translation 4.9 -2.5 0
+  translation 4.9 -5.03 0
   name "wall(2)"
-  size 0.2 5 3
+  size 0.2 10 3
 }
 Solid {
-  translation 0 0 -544136828.3585525
+  translation 0 0 -1199332470.0728679
   physics Physics {
     mass 0.1
   }
-  linearVelocity 0 0 -27441.002880026477
+  linearVelocity 0 0 -116652.98592017071
 }
 PointLight {
   attenuation 0 0 1
@@ -824,6 +770,11 @@ Wall {
   translation 4.9 2.03 0
   name "wall(3)"
   size 0.2 2.5 3
+}
+Wall {
+  translation -8.915 -2.58 0
+  name "wall(6)"
+  size 0.25 5.8 3
 }
 Wall {
   translation -1.875 2.68 0
@@ -841,75 +792,41 @@ Table {
   name "table(1)"
 }
 Orange {
-  translation -11.952455946955345 -6.3661258760473345 0.7986905583890866
-  rotation 0.492399120553491 0.8552258941074654 -0.16165325894096594 0.7935677648310954
+  translation -11.952492191365383 -6.366145180924854 0.7987068160534353
+  rotation 0.4840002512973945 0.8579352040027228 -0.1723105988523784 0.7913916954157322
 }
 Orange {
-  translation -11.853505091189792 -6.352947152123309 0.7988187472696751
-  rotation -0.024754564705168305 0.4661318377530165 0.8843688830794836 0.8539070183133995
+  translation -11.853559584504737 -6.352661148827518 0.7987539606892631
+  rotation -0.03062174124873413 0.45455790312058664 0.8901906659101246 0.8671447630098352
   name "orange(1)"
 }
 Orange {
-  translation -11.995748498409865 -6.245296876004135 0.8875255451735381
-  rotation -0.43101039400819924 -0.9015700805872897 0.03743567879342757 2.054432270218428
+  translation -11.995631627880703 -6.2450760690598175 0.8871969186554128
+  rotation -0.44926225028325567 -0.8914269961134201 0.05934088869093609 2.078006810922969
   name "orange(2)"
 }
 Orange {
-  translation -11.913876197366045 -6.313857728577518 0.9251595958831001
-  rotation -0.9516730939187055 -0.03344752054120155 -0.3052860718749624 0.654480886128929
+  translation -11.913953306751912 -6.313648274466258 0.9253957092042185
+  rotation -0.9516281374902005 -0.031169448935286396 -0.3056670629786642 0.6510560245669318
   name "orange(3)"
 }
 Orange {
-  translation -11.804594937861323 -6.206301840887699 0.9203800462563214
-  rotation -0.7367247504316445 0.6677579440664598 0.10647051346530415 0.7288694350661535
+  translation -11.804604692026455 -6.206296494085818 0.920367802947
+  rotation -0.7362331879459529 0.6683882284214432 0.1059144422379867 0.7275862827136528
   name "orange(4)"
 }
 Orange {
-  translation -11.831818516416826 -6.396257073680024 0.8862046693603055
-  rotation -0.5886248188396426 -0.7805897230181612 -0.21023916610476778 0.5846468715833114
+  translation -11.8317579159598 -6.3962404988461286 0.8859375177522578
+  rotation -0.5816146830592465 -0.7846743964203333 -0.21450047098381395 0.5811577486217101
   name "orange(5)"
 }
 FruitBowl {
-  translation -11.910415443789647 -6.309443369423661 0.7390974799962425
-  rotation -0.013796789648869375 0.05494308599534805 -0.9983941635930634 0.012839532211709475
-}
-RoundTable {
-  translation -10.86 1.22 0
-  name "round table(1)"
-}
-Cabinet {
-  hidden position_6_0 5.759818909090392e-05
-  hidden translation_7 -1.1462039622752226e-05 -3.300964501740111e-10 0
-  hidden rotation_7 0 0 0.9999999999999999 5.7598190657556366e-05
-  hidden position_10_0 -4.896712650559465e-05
-  hidden translation_11 -8.282789445111282e-06 2.0279222745500647e-10 0
-  hidden rotation_11 0 0 -1 4.896712930780625e-05
-  hidden position_14_0 -4.156970749369404e-41
-  hidden position_22_0 -4.1569707498866845e-41
-  hidden position_30_0 -4.1569707493773585e-41
-  hidden position_38_0 -8.651003750290561e-41
-  translation -5.08 -3.68 0
-  rotation 0 0 1 3.14159
-  name "cabinet(2)"
-}
-Cabinet {
-  hidden position_6_0 5.759818909091248e-05
-  hidden translation_7 -1.146203962275393e-05 -3.300964501740111e-10 0
-  hidden rotation_7 0 0 0.9999999999999999 5.7598190657556366e-05
-  hidden position_10_0 -4.896712650559465e-05
-  hidden translation_11 -8.282789445111282e-06 2.0279222745500647e-10 0
-  hidden rotation_11 0 0 -1 4.896712930780625e-05
-  hidden position_14_0 -4.156970749369404e-41
-  hidden position_22_0 -4.1569707498866845e-41
-  hidden position_30_0 -4.1569707493773585e-41
-  hidden position_38_0 -8.651003749374856e-41
-  translation -5.08 -2.69 0
-  rotation 0 0 1 3.14159
-  name "cabinet(3)"
+  translation -11.910415477705488 -6.309443403756967 0.7390974799935388
+  rotation -0.013840742378799778 0.0554012476028705 -0.9983682364811339 0.0128398861097478
 }
 DEF TURTLEBOT3_BURGER Robot {
-  translation -2.098743858630799 5.60202482084115 -0.0002477106284614408
-  rotation 0.002369130151393318 -0.0023761226980846487 0.9999943706157798 1.571918870465952
+  translation -8.597323779674333 3.8553233442292774 -0.00024739870087860105
+  rotation -0.0029864069503221058 0.002953235674921096 -0.9999911798473902 -1.5850630924651234
   children [
     Pose {
       translation -0.03 0 0.153
@@ -1574,7 +1491,7 @@ DEF TURTLEBOT3_BURGER Robot {
     }
     DEF RIGHT_JOINT HingeJoint {
       jointParameters HingeJointParameters {
-        position 2612.831438627859
+        position 8092.232041084577
         axis 0 1 0
         anchor 0 -0.08 0.033
       }
@@ -1591,7 +1508,7 @@ DEF TURTLEBOT3_BURGER Robot {
       ]
       endPoint Solid {
         translation 0 -0.08 0.033
-        rotation 0 1 0 6.102373333802992
+        rotation 0 -1 0 6.000982684437661
         children [
           DEF RIGHT_WHEEL Pose {
             rotation 1 0 0 -1.5708003061004252
@@ -1689,13 +1606,13 @@ DEF TURTLEBOT3_BURGER Robot {
             0 0 0
           ]
         }
-        linearVelocity 1.7129058985673122e-08 -2.2735445671051163e-10 3.427408355373195e-08
-        angularVelocity 5.939681911360431e-07 6.413845011441872e-10 2.1398259329290235e-07
+        linearVelocity -1.5646261506383613e-08 3.118826006113324e-07 3.9174108388598254e-08
+        angularVelocity -4.841421058624942e-06 -1.57245710349978e-06 -1.8563712202266306e-07
       }
     }
     DEF LEFT_JOINT HingeJoint {
       jointParameters HingeJointParameters {
-        position 2463.3839093586143
+        position 7824.101004921821
         axis 0 1 0
         anchor 0 0.08 0.033
       }
@@ -1712,7 +1629,7 @@ DEF TURTLEBOT3_BURGER Robot {
       ]
       endPoint Solid {
         translation 0 0.08 0.033
-        rotation 0.9989845135600928 -1.7177545615855351e-06 -0.045054873922301904 3.1415957925665428
+        rotation -0.8109137341118444 2.296960030393429e-06 0.5851657165483202 3.1415919107597707
         children [
           DEF RIGHT_WHEEL Pose {
             rotation 1 0 0 -1.5708003061004252
@@ -1738,18 +1655,18 @@ DEF TURTLEBOT3_BURGER Robot {
             0 0 0
           ]
         }
-        linearVelocity 1.7167220893446953e-08 -3.436302369860697e-08 3.450457749386504e-08
-        angularVelocity 5.921823349253845e-07 6.39387525882688e-10 2.1398257667592609e-07
+        linearVelocity -1.453098509451428e-08 2.3373984516419963e-07 -1.9635201206842658e-07
+        angularVelocity -4.8362748414222835e-06 -1.5723837348332962e-06 -1.8563707766115453e-07
       }
     }
     DEF CASTER_JOINT BallJoint {
       jointParameters BallJointParameters {
-        position -1798.7726343167349
+        position 5141.143149485833
         anchor -0.081 0 0.004
       }
       endPoint Solid {
-        translation -0.08100086326976541 7.078322944220616e-06 0.0040146860015187885
-        rotation 0.6060513532837296 -0.536703026938746 -0.5870703689147899 -2.525756137513663
+        translation -0.08104578987876954 1.3052651629763545e-05 0.004114261290695809
+        rotation 0.9028340522994215 0.2548797041241403 -0.3463047941253425 2.126033110933647
         children [
           Shape {
             appearance PBRAppearance {
@@ -1763,8 +1680,8 @@ DEF TURTLEBOT3_BURGER Robot {
         boundingObject USE CASTER_SPHERE
         physics Physics {
         }
-        linearVelocity 3.477878793093073e-08 1.9851242577706744e-10 1.1648869524466905e-10
-        angularVelocity -2.326541948941287e-06 2.582170087718436e-05 -6.882515219714883e-09
+        linearVelocity 8.123817622840701e-05 -2.3868915579458508e-05 3.151660012536634e-07
+        angularVelocity 0.005854071128445806 0.02034633780245924 1.7089418325827987
       }
     }
     DEF BODY Pose {
@@ -1983,6 +1900,34 @@ DEF TURTLEBOT3_BURGER Robot {
     ""
   ]
   supervisor TRUE
-  linearVelocity 2.430891630746508e-08 -2.6467320705164386e-08 -1.955940541164543e-08
-  angularVelocity 5.932219674220794e-07 6.390617083889096e-10 2.1398198047090383e-07
+  linearVelocity -1.0031227431825609e-07 3.816784718677329e-07 8.091565628576781e-08
+  angularVelocity -4.831443117072341e-06 -1.5705225233505527e-06 -1.857180437522731e-07
+}
+Robot {
+  translation 6.5 0.2 5.4
+  name "Scanner"
+  boundingObject Shape {
+    geometry Box {
+      size 0.1 0.1 0.1
+    }
+  }
+  controller "mpa_generator"
+  supervisor TRUE
+}
+Robot {
+  name "tree parser"
+  boundingObject Shape {
+    geometry Box {
+      size 0.1 0.1 0.1
+    }
+  }
+  controller "tree_parser"
+}
+Fridge {
+  hidden position_0_0 -0.0003073383837868825
+  hidden position_0_1 0.0003073385202489223
+  hidden rotation_1 0 0 -1 0.0006146744015331501
+  hidden rotation_2 0 0 1 0.0006146746609029804
+  translation 4.28 1.76999 0
+  rotation 0 0 1 3.14159
 }
